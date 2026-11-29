@@ -549,3 +549,14 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .paper.idp .ilt th{padding:7px 5px;font-size:10px}
 .paper.idp .ilt td{padding:6px 7px;font-size:10.5px}
 .paper.idp .ilt th.l{padding-left:7px}
+
+/* daftar identitas: judul tanpa garis, kotak info ringkas satu baris */
+.idp .idtt b{border-bottom:0;padding:0 14px}
+.idp .idi{margin-bottom:10px}
+.idp .idi>div{padding:5px 12px;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px}
+.idp .idi small{display:inline;font-size:9px;margin:0}
+.idp .idi small::after{content:":"}
+.idp .idi b{display:inline;font-size:11.5px}
+.idp .idi em{display:inline;font-size:9.5px}
+.idp .idi em::before{content:"("}
+.idp .idi em::after{content:")"}
