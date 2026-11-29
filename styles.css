@@ -472,3 +472,21 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .pdfmode .paper.kls{padding:0!important;box-shadow:none!important;border:0!important}
 .pdfmode .kls .klw{overflow:visible}
 @media print{.paper.kls{padding:0!important}}
+
+/* laporan kelas: warna header ungu seperti rapor, font hitam, tanda tangan seragam */
+.paper.kls{color:#000}
+.paper.kls th{background:#efe4f8!important;color:#000!important;border:1px solid #cbb8de!important}
+.paper.kls td{border-color:#cbb8de!important;color:#000}
+.paper.kls tr:nth-child(even) td{background:#fff}
+.kls .klt{background:#efe4f8;color:#000;border:1px solid #cbb8de;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.kls .klt small{opacity:1;color:#000}
+.kls .klc small,.kls .klk small,.paper.kls small,.kls .kln,.kls .kll{color:#000}
+.kls .klc span,.kls .klk div{border-color:#cbb8de}
+.kls .klk div{background:#fff}
+.kls .klk b,.kls .klh{color:#000}
+.kls .klh{border-bottom-color:#cbb8de}
+.kls .ab tr.ft td{background:#efe4f8!important}
+.kls .kls-s .sign{font-size:12px;margin-top:16px}
+.kls .kls-s .sign small,.paper.kls .kls-s .sign small{font-size:inherit!important;color:#000;margin-bottom:70px}
+.kls .kls-s .sign span{font-size:inherit;color:#000}
+.kls .kls-s .sgd{font-size:12px;color:#000}
