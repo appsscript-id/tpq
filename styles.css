@@ -490,3 +490,13 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .kls .kls-s .sign small,.paper.kls .kls-s .sign small{font-size:inherit!important;color:#000;margin-bottom:70px}
 .kls .kls-s .sign span{font-size:inherit;color:#000}
 .kls .kls-s .sgd{font-size:12px;color:#000}
+
+/* absensi kelas: kotak netral (tanpa latar), hanya huruf H/I/S/A yang berwarna */
+.kls .ab td.kH,.kls .ab td.kI,.kls .ab td.kS,.kls .ab td.kA,.kls .ab td.k0,.kls .kll i.kH,.kls .kll i.kI,.kls .kll i.kS,.kls .kll i.kA,.kls .kll i.k0{background:#fff!important}
+.kls .ab td.kH,.kls .kll i.kH{color:#0f7a4f;font-weight:700}
+.kls .ab td.kI,.kls .kll i.kI{color:#b07400;font-weight:700}
+.kls .ab td.kS,.kls .kll i.kS{color:#1f5fc0;font-weight:700}
+.kls .ab td.kA,.kls .kll i.kA{color:#c62828;font-weight:800}
+
+/* absensi kelas: hanya Alpa yang diberi latar merah muda */
+.kls .ab td.kA,.kls .kll i.kA{background:#f8d3d2!important;color:#b3231f;font-weight:800}
