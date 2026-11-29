@@ -567,3 +567,6 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .idp .idi small{color:var(--g2)}
 .idp .idi b,.idp .idi em{color:#000}
 .paper.idp .ilt th,.paper.idp .ilt th.l{text-align:center;vertical-align:middle;padding-left:5px;padding-right:5px}
+
+/* daftar identitas: isi tiga kotak info rata tengah kanan-kiri */
+.idp .idi>div{justify-content:center;text-align:center}
