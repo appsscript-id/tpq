@@ -527,3 +527,12 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .idp .ids .sign span{font-size:inherit;color:#000}
 .pdfmode .paper.idp{padding:0!important;box-shadow:none!important;border:0!important}
 @media print{.paper.idp{padding:0!important}}
+
+/* daftar identitas santri per kelas (tabel) */
+.idp .idcl{justify-content:center;margin:0 0 14px}
+.paper.idp table.ilt{display:table!important;width:100%;table-layout:fixed;border-collapse:collapse;overflow:visible!important;margin:0}
+.paper.idp .ilt th{background:#efe4f8!important;color:#000;font-size:10.5px;font-weight:700;padding:6px 5px;border:1px solid #cbb8de!important;text-align:center;letter-spacing:0;text-transform:none;line-height:1.25;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.paper.idp .ilt td{background:#fff;color:#000;font-size:10.5px;padding:5px 6px;border:1px solid #cbb8de!important;vertical-align:middle;overflow-wrap:anywhere}
+.paper.idp .ilt td.c{text-align:center}
+.paper.idp .ilt th.l,.paper.idp .ilt td.l{text-align:left}
+.paper.idp .ilt tr{break-inside:avoid;page-break-inside:avoid}
