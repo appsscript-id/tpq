@@ -503,3 +503,27 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 
 /* garis tanda tangan: tidak sepanjang kolom, lebar mengikuti nama (minimal 62%) dan di tengah */
 .sign span,.jss span,.kls .sign span{display:table!important;margin-left:auto;margin-right:auto;min-width:62%;max-width:100%;padding-left:14px;padding-right:14px;box-sizing:border-box}
+
+/* ===== kartu identitas santri ===== */
+.paper.idp{font-size:12px;line-height:1.45;color:#000;page-break-after:auto;break-after:auto}
+.idp+.idp{page-break-before:always;break-before:page}
+.box:has(.idp) .idp+.idp,.modal:has(.idp) .idp+.idp{margin-top:28px;padding-top:28px;border-top:2px dashed var(--ln)}
+.idp .idt{text-align:center;font-weight:800;font-size:15px;letter-spacing:.08em;background:#efe4f8;border:1px solid #cbb8de;border-radius:8px;padding:8px 10px;margin:4px 0 16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.idp .idh{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.idp .idf{width:96px;height:128px;flex:none;border:1.5px dashed #b79bd1;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;color:#000;background:#faf6fd;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.idp .idn{flex:1;min-width:0}
+.idp .idn>b{display:block;font-size:22px;line-height:1.2;color:#000;margin-bottom:8px;overflow-wrap:anywhere}
+.idp .idc{display:flex;flex-wrap:wrap;gap:8px}
+.idp .idc span{background:#efe4f8;border:1px solid #cbb8de;border-radius:999px;padding:3px 12px;font-size:11.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.idp .idk{background:#efe4f8;border:1px solid #cbb8de;border-bottom:0;border-radius:8px 8px 0 0;padding:6px 12px;font-weight:700;font-size:12px;margin-top:14px;color:#000;break-after:avoid;page-break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.paper.idp table.idg{display:table!important;width:100%;table-layout:fixed;border-collapse:collapse;overflow:visible!important;margin:0}
+.paper.idp .idg th,.paper.idp .idg td{border:1px solid #cbb8de!important;padding:7px 12px;font-size:12px;text-align:left;vertical-align:top;color:#000;letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.paper.idp .idg th{width:32%;background:#faf6fd!important;font-weight:600;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.paper.idp .idg td{background:#fff}
+.idp .ids{margin-top:30px;break-inside:avoid;page-break-inside:avoid}
+.idp .ids .sgd{width:calc((100% - 40px)/2);margin-left:auto;text-align:center;font-size:12px;color:#000}
+.idp .ids .sign{font-size:12px;margin-top:16px}
+.idp .ids .sign small{font-size:inherit!important;color:#000;margin-bottom:70px}
+.idp .ids .sign span{font-size:inherit;color:#000}
+.pdfmode .paper.idp{padding:0!important;box-shadow:none!important;border:0!important}
+@media print{.paper.idp{padding:0!important}}
