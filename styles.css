@@ -423,3 +423,52 @@ input.bad{border-color:var(--r)!important;outline:3px solid #e0524f22}
 .jp .jpi td:last-child{padding-right:1.1em}
 .jp .jpi tr:first-child td{padding-top:.8em}
 .jp .jpi tr:last-child td{padding-bottom:.8em}
+
+/* ===== laporan per kelas (absensi, ringkasan & setoran): tampilan beda dari laporan jurnal santri ===== */
+.paper.kls{font-size:11px;line-height:1.35;color:#1d1028;page-break-after:auto;break-after:auto}
+.kls+.kls{page-break-before:always;break-before:page}
+.box:has(.kls) .kls+.kls,.modal:has(.kls) .kls+.kls{margin-top:28px;padding-top:28px;border-top:2px dashed var(--ln)}
+.paper.kls table{display:table!important;width:100%;table-layout:fixed;border-collapse:collapse;overflow:visible!important}
+.kls .klt{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#3b1259;color:#fff;border-radius:8px;padding:10px 14px;margin:2px 0 10px}
+.kls .klt small{display:block;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.kls .klt b{font-size:14px;letter-spacing:.02em}
+.kls .klt>span{font-size:11px;white-space:nowrap}
+.kls .klc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.kls .klc span{border:1px solid #ddd0ea;border-radius:8px;padding:6px 10px;background:#fff}
+.kls .klc small{display:block;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#7a6a8c}
+.kls .klc b{font-size:12px}
+.kls .klh{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#3b1259;border-bottom:1.5px solid #ddd0ea;padding-bottom:3px;margin:14px 0 8px;break-after:avoid;page-break-after:avoid}
+.paper.kls th{background:#3b1259!important;color:#fff!important;border:1px solid #3b1259!important;font-size:10px;font-weight:600;padding:5px 3px;text-align:center;letter-spacing:0;text-transform:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.paper.kls th.l,.paper.kls td.l{text-align:left;padding-left:6px}
+.paper.kls th small{display:block;font-size:8px;font-weight:400;opacity:.85}
+.paper.kls td{border:1px solid #e3d8ee!important;padding:4px 5px;font-size:10.5px;vertical-align:middle;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.paper.kls td.c{text-align:center}
+.paper.kls tr:nth-child(even) td{background:#faf6fd}
+.paper.kls tr{break-inside:avoid;page-break-inside:avoid}
+.paper.kls small{font-size:.85em;color:#6c5d7d}
+.kls .ab td.c{padding:3px 0;font-size:10px}
+.kls .ab td.kH,.kls .kll .kH{background:#cfeee0!important;color:#137a52;font-weight:700}
+.kls .ab td.kI,.kls .kll .kI{background:#fbe9b9!important;color:#8a5a00;font-weight:700}
+.kls .ab td.kS,.kls .kll .kS{background:#d3e3fa!important;color:#2c5aa0;font-weight:700}
+.kls .ab td.kA,.kls .kll .kA{background:#f8d3d2!important;color:#b3302d;font-weight:700}
+.kls .ab td.k0{background:#fff!important}
+.kls .ab tr.ft td{background:#efe5f8!important;font-weight:700}
+.kls .kll{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 0;font-size:10px;color:#4a3b5c}
+.kls .kll span{display:inline-flex;align-items:center;gap:5px}
+.kls .kll i{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:3px;font-style:normal;font-size:9px;border:1px solid #e3d8ee}
+.kls .klk{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 10px}
+.kls .klk div{border:1px solid #ddd0ea;border-radius:8px;padding:8px 6px;text-align:center;background:#faf6fd}
+.kls .klk b{display:block;font-size:18px;color:#3b1259}
+.kls .klk small{font-size:9px;letter-spacing:.05em;text-transform:uppercase}
+.kls .kbar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#eee5f5}
+.kls .kbar u{display:block;text-decoration:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.kls .kll span i[style]{width:10px;height:10px;border:0;border-radius:2px}
+.kls .kln{font-size:9.5px;color:#6c5d7d;margin:6px 0 0}
+.kls .klp{margin:0;padding-left:18px;font-size:11px}
+.kls .klp li{margin:2px 0}
+.kls .klw{overflow-x:auto}
+.kls .kls-s{margin-top:22px;break-inside:avoid;page-break-inside:avoid}
+.kls .kls-s .sgd{width:calc((100% - 40px)/2);margin-left:auto;text-align:center}
+.pdfmode .paper.kls{padding:0!important;box-shadow:none!important;border:0!important}
+.pdfmode .kls .klw{overflow:visible}
+@media print{.paper.kls{padding:0!important}}
